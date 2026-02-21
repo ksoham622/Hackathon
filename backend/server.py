@@ -12,7 +12,7 @@ app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000"], allo
 @app.websocket("/api/chat")
 async def websocket_endpoint(websocket: WebSocket):
     await websocket.accept()
-    await websocket.send_text(json.dumps({"type": "status", "message": "Connected to Secure Agent"}))
+    await websocket.send_text(json.dumps({"type": "status", "message": "Connected to X-Agent"}))
     
     # Store conversation history for this session
     chat_history = []
